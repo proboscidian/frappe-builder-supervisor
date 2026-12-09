@@ -1,0 +1,108 @@
+[
+  {
+    "blockId": "root",
+    "blockName": "body",
+    "element": "div",
+    "originalElement": "body",
+    "baseStyles": {
+      "display": "flex",
+      "flexDirection": "column",
+      "alignItems": "center",
+      "width": "100%",
+      "minHeight": "100vh",
+      "backgroundColor": "#FFFFFF",
+      "color": "#0F172A",
+      "fontFamily": "Inter"
+    },
+    "children": [
+      {
+        "blockId": "hero-section",
+        "blockName": "Hero Section",
+        "element": "section",
+        "baseStyles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "alignItems": "center",
+          "width": "100%",
+          "maxWidth": "1200px",
+          "paddingTop": "96px",
+          "paddingBottom": "96px",
+          "paddingLeft": "32px",
+          "paddingRight": "32px",
+          "rowGap": "24px",
+          "textAlign": "center"
+        },
+        "mobileStyles": {
+          "paddingTop": "56px",
+          "paddingBottom": "56px",
+          "paddingLeft": "16px",
+          "paddingRight": "16px"
+        },
+        "children": [
+          {
+            "blockId": "hero-title",
+            "blockName": "Hero H1",
+            "element": "h1",
+            "innerHTML": "Frappe Builder Supervisor Smoke Test",
+            "baseStyles": {
+              "fontSize": "48px",
+              "fontWeight": "700",
+              "lineHeight": "1.15",
+              "color": "#0F172A",
+              "marginTop": "0px",
+              "marginBottom": "0px"
+            },
+            "mobileStyles": {
+              "fontSize": "32px"
+            },
+            "children": []
+          },
+          {
+            "blockId": "hero-subtitle",
+            "blockName": "Hero Subtitle",
+            "element": "p",
+            "innerHTML": "Draft-authored, lint-validated, and verified across desktop, tablet, and mobile viewports before publishing.",
+            "baseStyles": {
+              "fontSize": "18px",
+              "lineHeight": "1.6",
+              "maxWidth": "640px",
+              "color": "#475569",
+              "marginTop": "0px",
+              "marginBottom": "0px"
+            },
+            "children": []
+          },
+          {
+            "blockId": "hero-cta",
+            "blockName": "Primary CTA",
+            "element": "a",
+            "innerHTML": "Explore Documentation",
+            "attributes": {
+              "href": "/"
+            },
+            "baseStyles": {
+              "display": "inline-flex",
+              "alignItems": "center",
+              "justifyContent": "center",
+              "paddingTop": "12px",
+              "paddingBottom": "12px",
+              "paddingLeft": "24px",
+              "paddingRight": "24px",
+              "borderTopLeftRadius": "8px",
+              "borderTopRightRadius": "8px",
+              "borderBottomLeftRadius": "8px",
+              "borderBottomRightRadius": "8px",
+              "backgroundColor": "#2563EB",
+              "color": "#FFFFFF",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "textDecoration": "none",
+              "hover:backgroundColor": "#1D4ED8"
+            },
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]

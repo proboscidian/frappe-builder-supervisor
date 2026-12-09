@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "frappe-builder-bridge": {
+      "command": "python3",
+      "type": "stdio",
+      "args": [
+        "mcp/server.py"
+      ]
+    }
+  }
+}

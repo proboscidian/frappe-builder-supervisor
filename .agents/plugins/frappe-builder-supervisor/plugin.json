@@ -1,0 +1,13 @@
+{
+  "name": "frappe-builder-supervisor",
+  "displayName": "Frappe Builder Supervisor",
+  "version": "1.0.0",
+  "description": "Supervising agent bundle for Frappe Builder website construction: safe draft-first REST/MCP connector, official block linter, snapshot/rollback helpers, and multi-viewport QA orchestration skill.",
+  "keywords": [
+    "frappe",
+    "frappe-builder",
+    "website-builder",
+    "mcp",
+    "qa"
+  ]
+}

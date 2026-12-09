@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "frappe-builder": {
+      "commit": "022631f91521ef50e257a7a0e9644ed91a761733",
+      "computedHash": "111e6e90569ffc41e2c92f5cbb52d98f8d45db1815150f89e3d4ba7d4014ca39",
+      "installMode": "copy",
+      "skillPath": "skills/frappe-builder/SKILL.md",
+      "source": "frappe/builder",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
